@@ -1,0 +1,141 @@
+
+/* Basic styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    padding: 30px;
+    color: #222;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.header h1 {
+    color: #343a70;
+    font-size: 32px;
+}
+
+/* Add task form */
+.task-form {
+    display: flex;
+    gap: 10px;
+}
+
+.task-form input,
+.task-form select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+}
+
+.task-form button {
+    background-color: #5358c9;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* Board layout */
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* Column styling */
+.column {
+    background-color: #e9ecf5;
+    padding: 20px;
+    border-radius: 12px;
+    min-height: 450px;
+}
+
+.column h2 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.column h2 span {
+    color: #777;
+    font-size: 14px;
+}
+
+/* Task cards */
+.task-card {
+    background-color: white;
+    padding: 18px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 7px rgba(0,0,0,0.06);
+}
+
+.task-card h3 {
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+/* Priority colours */
+:root {
+    --high: #e74c3c;
+    --medium: #f39c12;
+    --low: #27ae60;
+}
+
+.priority-high {
+    color: var(--high);
+    background-color: #fdecea;
+}
+
+.priority-medium {
+    color: var(--medium);
+    background-color: #fff4dc;
+}
+
+.priority-low {
+    color: var(--low);
+    background-color: #e5f8ed;
+}
+
+.task-card span {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.task-card p {
+    margin-top: 15px;
+    color: #777;
+    font-size: 13px;
+}
+
+/* Mobile responsive design */
+@media (max-width: 700px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .task-form {
+        flex-wrap: wrap;
+    }
+
+    .board {
+        grid-template-columns: 1fr;
+    }
+}
